@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="other/logo2trans.png">
+    <title>H+P Renostavby</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+    <div class="wrapper header">
+        <header class="container">
+            <a href="index.html">
+                <img src="other/logo2trans.png" class="logo" alt="logo"> 
+                </a>
+            <nav>
+                <button class="menu-toggle" aria-label="Otevřít menu">&#9776;</button>
+                <ul>
+                    <li><a href="index.html">Domů</a></li>
+                    <li class="active"><a href="onas.html">O nás</a></li>
+                    <li><a href="sluzby.html">Služby</a></li>
+                    <li><a href="galerie.html">Galerie</a></li>
+                    <li><a href="reference.html">Reference</a></li>
+                    <li class="btn"><a href="kontakty.html">Kontakt</a></li>
+                </ul>
+            </nav>
+         </header>
+    </div>
+
+<div class="wrapper">
+     <div class="hero-onas container">
+        <div class="info">
+            <h1>Naším hlavním zaměřením je rekonstrukce roubených staveb. </h1>
+            <p>Naše rodinná firma byla založena v roce 2023 avšak v oboru máme letité zkušenosti, které jsme získávali již od roku 2004 při rozsáhlé rekonstrukci vlastní roubenky a dále prací v oboru od roku 2012. 
+                Oživujeme i památkově chráněné objekty a to tradičními řemeslnými postupy jako jsou například hliněné omítky, drásání, použití dubových klínků a hlíny při spárování.
+                Provádíme povrchové úpravy roubení včetně ochranných nátěrů.
+                Vždy se řídíme závaznými stanovisky památkových úřadů.</p>
+                <a href="kontakty.html" class="btn">Kontakt</a>
+            </div>
+            <img src="img/Onas_foto.svg" alt="Studna">
+     </div>
+
+     <div class="container work">
+        <h2>Proč vybrat právě nás</h2>
+        <div class="blocks">
+            <div class="block">
+                <span class="badge purple">2021</span>
+                <h3>Rekonstrukce recepcí Galerie Myslbek</h3>
+                <p>V rámci této zakázky jsme provedli kompletní rekonstrukci recepčních prostor prestižní Galerie Myslbek v centru Prahy. Důraz byl kladen na detail, moderní design a maximální komfort pro návštěvníky i personál. Spolupráce probíhala v úzké koordinaci s investorem a architekty.
+                </p>
+            </div>
+            <div class="block">
+                <span class="badge brown">2022</span>
+                <h3>Rekonstrukce a provádění staveb pro Škoda Auto a. s. </h3>
+                <p>Pro významného českého výrobce automobilů jsme realizovali rekonstrukce a stavební úpravy v několika provozních areálech. Naše práce zahrnovala jak technicky náročné stavební zásahy, tak i precizní dokončovací práce v souladu s vysokými standardy společnosti Škoda Auto.
+                </p>
+            </div>
+            <div class="block">
+                <span class="badge green">2023</span>
+                <h3>Rekonstrukce obchodních jednotek v nákupních centrech</h3>
+                <p>V roce 2023 jsme se podíleli na modernizaci a rekonstrukci několika obchodních jednotek v předních nákupních centrech. Realizace probíhala za plného provozu, s důrazem na rychlost, kvalitu a minimalizaci dopadu na chod obchodů i zákazníky.
+                </p>
+            </div>
+        </div>
+     </div>
+</div>
+     <footer>
+        <div class="blocks container">
+            <div>
+                    <img src="other/logo2trans1.svg" alt="logo">
+                    <p>H+P Renostavby</p>
+            </div>
+            <div>
+                <h4>Navigační menu</h4>
+                <ul>
+                    <li><a href="index.html">Domů </a></li>
+                    <li><a href="onas.html">O nás</a></li>
+                    <li><a href="sluzby.html">Služby</a></li>
+                    <li><a href="galerie.html">Galerie</a></li>
+                    <li><a href="reference.html">Reference</a></li>
+                    <li><a href="kontakty.html">Kontakt</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Kontakt</h4>
+                <p>Petr Šujan</p>
+                <p>+420 606 095 099</p>
+                <p>petrsujan@seznam.cz</p>
+                <p>Újezd 5, 471 61 Jestřebí</p>
+                <p>IČ: 25420402</p>
+            </div>
+            <div>
+                <h4>ᅟ</h4>
+                <p>Helena Šujanová</p>
+                <p>+420 606 670 437</p>
+                <p>helasuja@seznam.cz</p>
+                <p>Újezd 5, 471 61 Jestřebí</p>
+                <p>IČ: 25420402</p>
+            </div>
+        </div>
+        <hr>
+        <p>Copyright ® 2025 H+P Renostavby All rights Reserved</p>
+        <p>Web slouží jako zápočtový projekt k předmětu TNPW1. Maksym Javynec | yavynma1@uhk.cz. Naposledy aktualizováno 21.01.2025</p>
+    </footer>
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+          const menuToggle = document.querySelector('.menu-toggle');
+          const navUl = document.querySelector('nav ul');
+          if(menuToggle && navUl) {
+            menuToggle.addEventListener('click', () => {
+              navUl.classList.toggle('open');
+              // Zablokování scrollování stránky při otevřeném menu
+              document.body.style.overflow = navUl.classList.contains('open') ? 'hidden' : '';
+            });
+            // Zavři menu po kliknutí na odkaz
+            navUl.querySelectorAll('a').forEach(link => {
+              link.addEventListener('click', () => {
+                navUl.classList.remove('open');
+                document.body.style.overflow = '';
+              });
+            });
+          }
+        });
+        </script>
+</body>
+
+</html> 

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/x-icon" href="other/logo2trans.png">
+  <title>H+P Renostavby</title>
+  <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+<div class="wrapper header">
+    <header class="container">
+        <a href="index.html">
+            <img src="other/logo2trans.png" class="logo" alt="Logo"> 
+            </a>
+        <nav>
+            <button class="menu-toggle" aria-label="Otevřít menu">&#9776;</button>
+            <ul>
+                <li><a href="index.html">Domů</a></li>
+                <li><a href="onas.html">O nás</a></li>
+                <li><a href="sluzby.html">Služby</a></li>
+                <li><a href="galerie.html">Galerie</a></li>
+                <li><a href="reference.html">Reference</a></li>
+                <li class="btn"><a href="kontakty.html">Kontakt</a></li>
+            </ul>
+        </nav>
+     </header>
+</div>
+
+<div class="feedback">
+    <div class="container">
+        <h2>Spojte se s námi!</h2>
+
+        <form id="contactForm">
+          <div class="inline">
+              <div>
+                  <label>Jméno</label>
+                  <input type="text" required>
+              </div>
+              <div>
+                  <label>Příjmení</label>
+                  <input type="text" required>
+              </div>
+          </div>
+          <label>Emailová adresa</label>
+          <input type="email" id="emailField" class="one-line" required>
+          <label>Vaše zpráva</label>
+          <textarea class="one-line" required></textarea>
+          <button type="submit">Odeslat zprávu</button>
+      </form>
+      
+
+        <div class="modal" id="confirmModal">
+            <div class="modal-content">
+              <p>Vaše zpráva byla úspěšně odeslána!</p>
+              <button id="closeModal">Zavřít</button>
+            </div>
+          </div>
+    </div>
+</div>
+<script>
+    const form = document.getElementById('contactForm');
+    const modal = document.getElementById('confirmModal');
+    const closeBtn = document.getElementById('closeModal');
+  
+    form.addEventListener('submit', function (e) {
+      e.preventDefault(); 
+      modal.style.display = 'flex'; 
+      form.reset(); 
+    });
+  
+    closeBtn.addEventListener('click', function () {
+      modal.style.display = 'none';
+    });
+  
+
+    window.addEventListener('click', function (e) {
+      if (e.target === modal) {
+        modal.style.display = 'none';
+      }
+    });
+
+  
+    document.addEventListener("DOMContentLoaded", function() {
+      const menuToggle = document.querySelector('.menu-toggle');
+      const navUl = document.querySelector('nav ul');
+      if(menuToggle && navUl) {
+        menuToggle.addEventListener('click', () => {
+          navUl.classList.toggle('open');
+          // Zablokování scrollování stránky při otevřeném menu
+          document.body.style.overflow = navUl.classList.contains('open') ? 'hidden' : '';
+        });
+        // Zavři menu po kliknutí na odkaz
+        navUl.querySelectorAll('a').forEach(link => {
+          link.addEventListener('click', () => {
+            navUl.classList.remove('open');
+            document.body.style.overflow = '';
+          });
+        });
+      }
+    });
+
+  </script>
+    <footer>
+        <div class="blocks container">
+            <div>
+                    <img src="other/logo2trans1.svg" alt="logo">
+                    <p>H+P Renostavby</p>
+            </div>
+            <div>
+                <h4>Navigační menu</h4>
+                <ul>
+                    <li><a href="index.html">Domů </a></li>
+                    <li><a href="onas.html">O nás</a></li>
+                    <li><a href="sluzby.html">Služby</a></li>
+                    <li><a href="galerie.html">Galerie</a></li>
+                    <li><a href="reference.html">Reference</a></li>
+                    <li><a href="kontakty.html">Kontakt</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Kontakt</h4>
+                <p>Petr Šujan</p>
+                <p>+420 606 095 099</p>
+                <p>petrsujan@seznam.cz</p>
+                <p>Újezd 5, 471 61 Jestřebí</p>
+                <p>IČ: 25420402</p>
+            </div>
+            <div>
+                <h4>ᅟ</h4>
+                <p>Helena Šujanová</p>
+                <p>+420 606 670 437</p>
+                <p>helasuja@seznam.cz</p>
+                <p>Újezd 5, 471 61 Jestřebí</p>
+                <p>IČ: 25420402</p>
+            </div>
+        </div>
+        <hr>
+        <p>Copyright ® 2025 H+P Renostavby All rights Reserved</p>
+        <p>Web slouží jako zápočtový projekt k předmětu TNPW1. Maksym Javynec | yavynma1@uhk.cz. Naposledy aktualizováno 21.01.2025</p>
+    </footer>
+</body>
+
+</html>
